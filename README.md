@@ -1,0 +1,2 @@
+# Minor-Practical
+Minor practical 
